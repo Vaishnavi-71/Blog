@@ -1,0 +1,37 @@
+.main{
+    display:flex;
+    border: 5px solid rgb(20, 51, 132);
+    border-radius: 30px;
+    background-color: rgb(31, 71, 120);
+    box-shadow: 7px 7px rgb(71, 124, 171);
+}
+
+.main h1{
+    padding: 10px;
+    font-size: 60px;
+    padding: 20px;
+    margin-left: 15px;
+    color: whitesmoke;
+}
+
+.main ul{
+    list-style: none;
+    display: flex;
+    margin-top: 25px;
+    margin-left: 60px;
+}
+
+.main li{
+    padding: 35px;
+    font-size: 20px;
+}
+
+.main a{
+    font-size: 22px;
+    text-decoration: none;
+    color: whitesmoke;
+}
+
+.main a:hover{
+    text-decoration: underline;
+}

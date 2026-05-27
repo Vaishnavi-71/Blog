@@ -1,0 +1,22 @@
+.home{
+    margin-top:60px;
+    margin-left: 180px;
+    margin-right: 180px;
+    border:2px solid;
+    border-radius: 50px;
+    background-color: rgb(41, 62, 122);
+}
+.home h1{
+    font-size: 35px;
+    color: whitesmoke;
+    font-style: italic;
+    line-height: 35px;
+}
+.home p{
+    color: rgb(242, 230, 250);
+    padding: 15px;
+    font-style: italic;
+}
+body{
+    background-color: rgb(5, 21, 66);
+}
